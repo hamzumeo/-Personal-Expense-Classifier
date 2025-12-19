@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Expense Classifier</title>
+</head>
+<body>
+    <h1>Personal Expense Classifier</h1>
+    <form method="POST">
+        <label>Enter Expense Title:</label>
+        <input type="text" name="expense" required>
+        <button type="submit">Predict Category</button>
+    </form>
+    {% if prediction %}
+        <h2>Predicted Category: {{ prediction }}</h2>
+    {% endif %}
+</body>
+</html>
